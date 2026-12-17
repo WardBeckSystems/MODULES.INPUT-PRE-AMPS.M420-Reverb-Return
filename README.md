@@ -14,6 +14,8 @@ Ward-Beck Systems M420, 1969|2. Wiki page: [M420 on WBSps.ca](https://wardbecksy
 
 **For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Photos
